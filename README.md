@@ -1,3 +1,52 @@
+# chatbot-in-vue
+
+A simple Vue 3 + Vite chat UI project with composables for lightweight AI-assisted chat interactions.
+
+## Features
+- Vue 3 + TypeScript + Vite
+- Small component set: `ChatWindow`, `TextMessage`, `RewardMessage`
+- Composable: `useChat` for message handling
+
+## Quickstart
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run dev server
+
+```bash
+npm run dev
+```
+
+3. Build for production
+
+```bash
+npm run build
+```
+
+4. Lint
+
+```bash
+npm run lint
+```
+
+## Project Structure
+- `src/` — application source
+  - `App.vue`, `ChatPage.vue`, `main.ts`
+  - `components/` — UI components
+  - `composables/useChat.ts` — chat logic
+  - `types/` — TypeScript types
+
+## Contributing
+Feel free to open issues or PRs. For small fixes, fork the repo, make changes and submit a PR.
+
+## License
+MIT
+
+---
+Repository: https://github.com/MaheshVankar/chatbot-in-vue
 # ai-assist
 
 This template should help get you started developing with Vue 3 in Vite.
