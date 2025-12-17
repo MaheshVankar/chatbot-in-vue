@@ -29,7 +29,7 @@ function loadInitialMessages() {
           role: 'assistant',
           type: 'text',
           payload: {
-            text: 'Welcome! Ask me about rewards.'
+            text: 'Welcome! Hello Again AI Assistant.'
           }
         }
       ]

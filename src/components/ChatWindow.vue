@@ -23,6 +23,7 @@ defineProps<{
     background: #efefef;
     display: flex;
     flex-direction: column;
+    padding-left: 10px;
     /* align-items: center; */
 } 
 </style>
