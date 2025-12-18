@@ -95,3 +95,7 @@ npm run build
 ```sh
 npm run lint
 ```
+
+## Keyboard Shortcut
+
+- Press Ctrl+5 to delete conversation history.
